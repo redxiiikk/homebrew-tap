@@ -7,7 +7,7 @@ cask "dozy" do
   desc "Local-first task tracking and time-boxing application"
   homepage "https://github.com/redxiiikk/dozy"
 
-  depends_on arch: :arm
+  depends_on arch: :arm64
 
   app "Dozy.app"
 
