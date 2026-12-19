@@ -11,8 +11,8 @@ cask "dozy" do
 
   app "Dozy.app"
 
-  postflight do
-    system_command "/usr/bin/codesign",
+  postflight_steps do
+    run "/usr/bin/codesign",
       args: [
         "--force",
         "--deep",
@@ -22,7 +22,7 @@ cask "dozy" do
         "#{staged_path}/Dozy.entitlements.plist",
         "#{appdir}/Dozy.app",
       ]
-    system_command "/usr/bin/codesign",
+    run "/usr/bin/codesign",
       args: ["--verify", "--deep", "--strict", "#{appdir}/Dozy.app"]
   end
 end
