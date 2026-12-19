@@ -19,10 +19,10 @@ cask "dozy" do
         "--sign",
         "-",
         "--entitlements",
-        "#{staged_path}/Dozy.entitlements.plist",
-        "#{appdir}/Dozy.app",
+        "{{staged_path}}/Dozy.entitlements.plist",
+        "{{appdir}}/Dozy.app",
       ]
     run "/usr/bin/codesign",
-      args: ["--verify", "--deep", "--strict", "#{appdir}/Dozy.app"]
+      args: ["--verify", "--deep", "--strict", "{{appdir}}/Dozy.app"]
   end
 end
