@@ -1,6 +1,6 @@
 cask "dozy" do
-  version "0.1.5"
-  sha256 "58a129fcee15c8cc7a66dc716d0822dcb6f986e2b102a1fc26c52391d805caba"
+  version "0.2.0"
+  sha256 "e073f537ebf35291ea3967fb7ab4492d8839adf8acf24191d49cd59a6525861c"
 
   url "https://github.com/redxiiikk/homebrew-tap/releases/download/dozy-v#{version}/Dozy-#{version}-darwin-arm64.tar.gz"
   name "Dozy"
